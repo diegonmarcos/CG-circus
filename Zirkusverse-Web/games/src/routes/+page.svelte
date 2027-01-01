@@ -177,9 +177,9 @@
 	.stats b { color: #fff; font-size: 12px; display: block; }
 	.play { margin-left: auto; background: linear-gradient(180deg, #6dff9a, #1ec760); color: #04210f; font-weight: 900; font-size: 15px; border-radius: 14px; padding: 11px 22px; box-shadow: 0 8px 22px #1ec76077, inset 0 1px 0 #fff8; }
 	.only { margin-left: auto; display: flex; align-items: center; gap: 8px; }
-	.one { display: flex; gap: 3px; padding: 0 8px; white-space: nowrap; }
-	.ec { flex: 1 1 0; min-width: 0; overflow: hidden; border: 1px solid color-mix(in srgb, var(--c) 45%, #0000); background: color-mix(in srgb, var(--c) 10%, #0000); border-radius: 9px; padding: 3px 1px 4px; font-size: min(9px, 2.3vw); font-weight: 800; text-align: center; letter-spacing: -0.02em; }
-	.ec small { display: block; font-size: min(6.5px, 1.7vw); letter-spacing: 0.06em; color: var(--c); font-weight: 800; opacity: 0.9; }
+	.one { display: flex; gap: 2px; padding: 0 5px; white-space: nowrap; }
+	.ec { flex: 1 1 0; min-width: 0; overflow: hidden; border: 1px solid color-mix(in srgb, var(--c) 45%, #0000); background: color-mix(in srgb, var(--c) 10%, #0000); border-radius: 9px; padding: 3px 0 4px; font-size: min(9px, 2.15vw); font-weight: 800; text-align: center; letter-spacing: -0.04em; }
+	.ec small { display: block; font-size: min(6.5px, 1.55vw); letter-spacing: 0; color: var(--c); font-weight: 800; opacity: 0.9; }
 	.ec span { display: block; }
 	.ec[data-engine='babylonjs'] span { font-size: 0.84em; line-height: 1.35; }
 	.ec i { display: block; font-style: normal; color: #9aa0c0; font-weight: 600; }
