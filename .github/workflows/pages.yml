@@ -23,9 +23,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Build the four apps
         working-directory: Zirkusverse-Web
         env:
@@ -35,6 +32,10 @@ jobs:
           npm test
           npm run build
           node test/test-sites.mjs built
+      # after the build: a repository without Pages still proves the four apps build
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: Zirkusverse-Web/dist
