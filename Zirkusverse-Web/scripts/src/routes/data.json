@@ -1,0 +1,14 @@
+{
+	"_doc": "Scripts. Until the real ones are published every entry is placeholder:true (a sample title and sample text). pages/page drive the progress bar; body is the text; pdf the exported file; link names the video or track made from the script.",
+	"kinds": [["screenplay", "🎬", "Screenplays"], ["series", "📺", "Series"], ["lyrics", "🎵", "Lyrics"], ["game", "🎮", "Game scripts"], ["podcast", "🎙", "Podcasts"], ["treatment", "📝", "Treatments"]],
+	"current": "night-circus-pilot",
+	"scripts": [
+		{ "id": "night-circus-pilot", "placeholder": true, "title": "The Night Circus — Pilot", "spine": "The Night Circus Pilot", "author": "Zirkus Studio", "kind": "screenplay", "status": "draft", "version": "Draft 3", "pages": 54, "page": 35, "edited": 1, "art": "160deg,#c2410c,#7c2d12" },
+		{ "id": "after-the-show", "placeholder": true, "title": "After the Show", "author": "Documentary", "kind": "screenplay", "status": "final", "version": "Final", "pages": 32, "edited": 2, "shelf": true, "link": { "href": "../videos/", "label": "Shot · linked to video" }, "art": "160deg,#0f766e,#134e4a" },
+		{ "id": "deep-blue", "placeholder": true, "title": "Deep Blue", "author": "Short film", "kind": "screenplay", "status": "draft", "version": "Draft 2", "pages": 18, "shelf": true, "art": "160deg,#1e3a8a,#172554" },
+		{ "id": "neon-notes", "placeholder": true, "title": "Neon Notes", "author": "Music video", "kind": "treatment", "status": "draft", "version": "Treatment", "pages": 6, "shelf": true, "art": "160deg,#7e22ce,#3b0764" },
+		{ "id": "neon-notes-lyrics", "placeholder": true, "title": "Neon Notes — lyrics", "author": "Lyrics", "kind": "lyrics", "status": "writing", "version": "Draft 1", "pages": 2, "edited": 3, "link": { "href": "../music/", "label": "Linked to track" }, "art": "160deg,#7e22ce,#3b0764" },
+		{ "id": "tour-1", "placeholder": true, "title": "Ep 1 Departure", "author": "Tour Diary", "kind": "series", "series": "Tour Diary", "episode": 1, "status": "final", "version": "Final", "pages": 20, "art": "160deg,#52525b,#18181b" },
+		{ "id": "tour-2", "placeholder": true, "title": "Ep 2 On the Road", "author": "Tour Diary", "kind": "series", "series": "Tour Diary", "episode": 2, "status": "draft", "version": "Draft 4", "pages": 22, "art": "160deg,#e11d48,#881337" }
+	]
+}

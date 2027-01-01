@@ -1,0 +1,28 @@
+{
+	"_doc": "Music, from the Music Prod exports. Until an export is published every entry is placeholder:true (a sample title, no file). A real track adds src and the bitDepth and sampleRate read from its file's metadata, and drops placeholder; the quality badge is computed from those two.",
+	"quality": { "badge": "MAX", "minBitDepth": 24, "minSampleRate": 88200 },
+	"featured": "night-circus",
+	"albums": [
+		{ "id": "night-circus", "placeholder": true, "title": "Night Circus", "artist": "Zirkus Studio", "type": "Album", "year": 2026, "tracks": 11, "bitDepth": 24, "sampleRate": 96000, "art": "135deg,#0b3d3a,#0f7c74 40%,#1b1b1b" },
+		{ "id": "sunset-set", "placeholder": true, "title": "Sunset Set", "artist": "Zirkus Studio", "type": "Album", "bitDepth": 24, "sampleRate": 96000, "recent": 1, "art": "135deg,#f12711,#f5af19" },
+		{ "id": "deep-blue", "placeholder": true, "title": "Deep Blue", "artist": "Zirkus Studio", "type": "EP", "tracks": 5, "bitDepth": 24, "sampleRate": 96000, "recent": 2, "art": "135deg,#00c6ff,#0072ff" },
+		{ "id": "neon-notes", "placeholder": true, "title": "Neon Notes", "artist": "Zirkus Studio", "type": "Single", "recent": 3, "art": "135deg,#8e2de2,#4a00e0" },
+		{ "id": "live-sessions", "placeholder": true, "title": "Live Sessions", "artist": "Guests", "type": "Album", "art": "135deg,#11998e,#38ef7d" }
+	],
+	"tracks": [
+		{ "id": "golden-hour", "placeholder": true, "title": "Golden Hour", "album": "sunset-set", "seconds": 222, "bitDepth": 24, "sampleRate": 96000, "art": "135deg,#f12711,#f5af19" },
+		{ "id": "night-circus-t", "placeholder": true, "title": "Night Circus", "album": "night-circus", "seconds": 245, "bitDepth": 24, "sampleRate": 96000, "art": "135deg,#f7971e,#ffd200" },
+		{ "id": "undertow", "placeholder": true, "title": "Undertow", "album": "deep-blue", "seconds": 178, "bitDepth": 16, "sampleRate": 44100, "art": "135deg,#00c6ff,#0072ff" },
+		{ "id": "green-room-live", "placeholder": true, "title": "Green Room (Live)", "album": "live-sessions", "seconds": 321, "bitDepth": 16, "sampleRate": 48000, "art": "135deg,#11998e,#38ef7d" }
+	],
+	"mixes": [
+		{ "id": "studio-mix", "placeholder": true, "title": "Studio Mix", "note": "Demos · WIP", "tracks": ["golden-hour", "undertow"], "art": "160deg,#ee0979,#ff6a00 60%,#200" },
+		{ "id": "live-mix", "placeholder": true, "title": "Live Mix", "note": "Stage recordings", "tracks": ["green-room-live"], "art": "160deg,#2193b0,#6dd5ed 60%,#002" },
+		{ "id": "chill-mix", "placeholder": true, "title": "Chill Mix", "note": "Ambient", "tracks": ["undertow", "night-circus-t"], "art": "160deg,#654ea3,#eaafc8 60%,#102" }
+	],
+	"artists": [
+		{ "name": "Zirkus Studio", "art": "#ffd200,#f12711" },
+		{ "name": "Studio Artist", "art": "#6dd5ed,#2193b0" },
+		{ "name": "Guests", "art": "#eaafc8,#654ea3" }
+	]
+}

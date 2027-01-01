@@ -1,0 +1,46 @@
+{
+	"_doc": "Games. engine: one of engines[].id, each in a group of the switcher. run.type 'web' plays run.url (relative to site) in the page; run.type 'download' shows 'Desktop only' (engine with web_export false) or 'Desktop / APK only' (no web export for that game) and run.url as its download, never Play. genres[].comingSoon are the placeholders of All and of the views holding defaultEngine; other engine views show engineComingSoon per genre.",
+	"site": "https://diegonmarcos.github.io/games",
+	"groups": [
+		{ "id": "2d", "label": "2D", "color": "#3dd6ff" },
+		{ "id": "3d", "label": "3D", "color": "#a45bff" },
+		{ "id": "cross", "label": "Cross", "color": "#1ec760" },
+		{ "id": "native", "label": "Native", "color": "#ffb13d" },
+		{ "id": "desktop", "label": "Desktop", "color": "#ff3d7f" }
+	],
+	"engines": [
+		{ "id": "js", "label": "JS", "group": "2d", "web_export": true },
+		{ "id": "phaser", "label": "Phaser", "group": "2d", "web_export": true },
+		{ "id": "pixijs", "label": "PixiJS", "group": "2d", "web_export": true },
+		{ "id": "threejs", "short": "Three", "label": "Three.js", "group": "3d", "web_export": true },
+		{ "id": "babylonjs", "short": "Babylon", "label": "Babylon.js", "group": "3d", "web_export": true },
+		{ "id": "godot", "label": "Godot", "group": "cross", "web_export": true },
+		{ "id": "unity", "label": "Unity", "group": "cross", "web_export": true },
+		{ "id": "cpp", "short": "C++", "label": "Custom C++", "group": "native", "web_export": true },
+		{ "id": "rust", "label": "Rust", "group": "native", "web_export": true },
+		{ "id": "unreal", "label": "Unreal", "group": "desktop", "web_export": false }
+	],
+	"defaultEngine": "js",
+	"engineComingSoon": 1,
+	"genres": [
+		{ "name": "Arcade", "icon": "🕹", "games": ["pinball", "pac-man"], "comingSoon": 3 },
+		{ "name": "Platform", "icon": "🏃", "games": ["mario"], "comingSoon": 3 },
+		{ "name": "Party", "icon": "🎤", "games": ["console"], "comingSoon": 2 },
+		{ "name": "Casual", "icon": "🐦", "games": ["clumsy-bird"], "comingSoon": 2 }
+	],
+	"featured": "pinball",
+	"games": [
+		{ "id": "console", "engine": "js", "run": { "type": "web", "url": "console" }, "title": "CONSOLE", "name": "Console", "tags": ["Party", "2–8 players", "Trivia · Karaoke"], "colors": ["#ff3d7f", "#7b2ff7", "#1a0b3a"], "scene": "party", "new": false },
+		{ "id": "pinball", "engine": "js", "run": { "type": "web", "url": "pinball" }, "title": "PINBALL", "name": "Pinball", "tags": ["Arcade", "1 player", "Physics"], "colors": ["#ffb13d", "#1346c2", "#050d2a"], "scene": "pinball", "new": false },
+		{ "id": "mario", "engine": "js", "run": { "type": "web", "url": "mario" }, "title": "SUPER MARIO", "name": "Super Mario", "tags": ["Platform", "1 player", "8 worlds"], "colors": ["#ff4d4d", "#3dc6ff", "#1f8f3a"], "scene": "platform", "new": true },
+		{ "id": "pac-man", "engine": "js", "run": { "type": "web", "url": "pac-man" }, "title": "PAC-MAN", "name": "Pac-Man", "tags": ["Arcade", "1 player", "Maze"], "colors": ["#ffe23d", "#2f4bff", "#03031a"], "scene": "maze", "new": false },
+		{ "id": "clumsy-bird", "engine": "js", "run": { "type": "web", "url": "clumsy-bird" }, "title": "FLAPPY BIRD", "name": "Flappy Bird", "tags": ["Casual", "1 player", "One-tap"], "colors": ["#3dd6ff", "#b5ecff", "#2fa84a"], "scene": "flyer", "new": true }
+	],
+	"achievements": [
+		{ "icon": "🏆", "name": "First play", "plays": 1 },
+		{ "icon": "⭐", "name": "Five plays", "plays": 5 },
+		{ "icon": "🔥", "name": "Ten minutes", "seconds": 600 },
+		{ "icon": "⏱", "name": "One hour", "seconds": 3600 },
+		{ "icon": "👑", "name": "Twenty plays", "plays": 20 }
+	]
+}

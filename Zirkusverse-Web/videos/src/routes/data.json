@@ -1,0 +1,20 @@
+{
+	"_doc": "Videos, from the Video Prod exports and their tags. Until an export is published every entry is placeholder:true (a sample title, no file). A real entry adds src (the video URL) and drops placeholder.",
+	"brand": "ZIRKUSVERSE",
+	"featured": "after-the-show",
+	"videos": [
+		{ "id": "after-the-show", "placeholder": true, "title": "After the Show", "tags": ["Documentary", "Live", "Behind the scenes"], "minutes": 12, "kind": "videos", "art": "135deg,#ff7a3d,#b3264a 45%,#2a0c3d" },
+		{ "id": "studio-04", "placeholder": true, "title": "Studio Session 04", "tags": ["Studio"], "minutes": 18, "kind": "videos", "progress": 0.62, "art": "135deg,#1e3c72,#2a5298 50%,#0b1a33" },
+		{ "id": "tour-2", "placeholder": true, "title": "Ep 2 · On the Road", "tags": ["Tour Diary"], "minutes": 24, "kind": "series", "series": "Tour Diary", "episode": 2, "progress": 0.25, "art": "135deg,#ff512f,#dd2476" },
+		{ "id": "tour-1", "placeholder": true, "title": "Ep 1 · Departure", "tags": ["Tour Diary"], "minutes": 22, "kind": "series", "series": "Tour Diary", "episode": 1, "art": "120deg,#333,#777" },
+		{ "id": "night-circus", "placeholder": true, "title": "NIGHT CIRCUS", "tags": ["Short"], "minutes": 9, "kind": "shorts", "top": 1, "art": "160deg,#f7971e,#ffd200 40%,#3a1c00" },
+		{ "id": "deep-blue", "placeholder": true, "title": "DEEP BLUE", "tags": ["Short"], "minutes": 7, "kind": "shorts", "top": 2, "art": "160deg,#00c6ff,#0072ff 50%,#001233" },
+		{ "id": "neon-notes", "placeholder": true, "title": "NEON NOTES", "tags": ["Music"], "minutes": 4, "kind": "videos", "top": 3, "art": "160deg,#8e2de2,#4a00e0 60%,#12002b" },
+		{ "id": "green-room", "placeholder": true, "title": "GREEN ROOM", "tags": ["Documentary"], "minutes": 15, "kind": "videos", "new": true, "poster": true, "art": "170deg,#11998e,#38ef7d 45%,#032b1c" },
+		{ "id": "red-lights", "placeholder": true, "title": "RED LIGHTS", "tags": ["Short"], "minutes": 11, "kind": "shorts", "new": true, "poster": true, "art": "170deg,#c31432,#240b36" },
+		{ "id": "sunset-set", "placeholder": true, "title": "SUNSET SET", "tags": ["Live"], "minutes": 41, "kind": "videos", "poster": true, "art": "170deg,#f12711,#f5af19 50%,#2b0d00" },
+		{ "id": "dreamcut", "placeholder": true, "title": "DREAMCUT", "tags": ["Short"], "minutes": 6, "kind": "shorts", "poster": true, "art": "170deg,#654ea3,#eaafc8 60%,#1c1030" },
+		{ "id": "track-01", "placeholder": true, "title": "Track 01 — Official", "tags": ["Music Video"], "minutes": 4, "kind": "videos", "music": true, "art": "120deg,#ee0979,#ff6a00" },
+		{ "id": "track-02", "placeholder": true, "title": "Track 02 — Live", "tags": ["Music Video"], "minutes": 5, "kind": "videos", "music": true, "art": "120deg,#2193b0,#6dd5ed" }
+	]
+}
