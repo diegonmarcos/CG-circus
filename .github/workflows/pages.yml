@@ -32,13 +32,13 @@ jobs:
           npm test
           npm run build
           node test/test-sites.mjs built
-      # after the build: a repository without Pages still proves the four apps build
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
+      # the artifact and the build come first: a repository without Pages still proves and keeps the four apps
       - uses: actions/upload-pages-artifact@v3
         with:
           path: Zirkusverse-Web/dist
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
   deploy:
     needs: build
     runs-on: ubuntu-latest
